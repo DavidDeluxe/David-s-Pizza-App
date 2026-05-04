@@ -1,0 +1,13 @@
+{
+  "name": "davids-pizza-app",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@types/react": "^19.2.14",
+    "react-scripts": "^5.0.1",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "dev": "react-scripts start"
+  }
+}
